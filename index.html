@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoGram</title>
+    <!-- Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fa-solid fa-camera-retro"></i>
+                <span>RoGram</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search photos, user">
+            </div>
+            <button class="add-btn">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+        </header>
+
+        <main>
+            <!-- Stories Section -->
+            <section class="stories-section">
+                <div class="section-header">
+                    <h2>Stories</h2>
+                    <a href="#" class="see-all">See all</a>
+                </div>
+                <div class="stories-list">
+                    <!-- Story Items -->
+                    <div class="story-item">
+                        <div class="story-ring">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=150&q=80"
+                                alt="Aisha">
+                        </div>
+                        <span class="story-name">Aisha N.</span>
+                        <span class="story-category text-blue">Travel</span>
+                    </div>
+                    <div class="story-item">
+                        <div class="story-ring">
+                            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=150&q=80"
+                                alt="Mateo">
+                        </div>
+                        <span class="story-name">Mateo A.</span>
+                        <span class="story-category text-cyan">City</span>
+                    </div>
+                    <div class="story-item">
+                        <div class="story-ring">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80"
+                                alt="Sienna">
+                        </div>
+                        <span class="story-name">Sienna P.</span>
+                        <span class="story-category text-purple">Nature</span>
+                    </div>
+                    <div class="story-item">
+                        <div class="story-ring">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80"
+                                alt="Lucas">
+                        </div>
+                        <span class="story-name">Lucas R.</span>
+                        <span class="story-category text-pink">Fashion</span>
+                    </div>
+                    <!-- Extra Stories (Hidden by default) -->
+                    <div class="story-item extra-story" style="display: none;">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=150&q=80"
+                            alt="Sarah" class="story-avatar">
+                        <span class="story-name">Sarah J.</span>
+                        <span class="story-category text-blue">Portrait</span>
+                    </div>
+                    <div class="story-item extra-story" style="display: none;">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+                            alt="David" class="story-avatar">
+                        <span class="story-name">David L.</span>
+                        <span class="story-category text-cyan">Sports</span>
+                    </div>
+                    <div class="story-item extra-story" style="display: none;">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=150&q=80"
+                            alt="Emma" class="story-avatar">
+                        <span class="story-name">Emma T.</span>
+                        <span class="story-category text-purple">Glamour</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filters Section -->
+            <section class="filters-section">
+                <div class="filters-list">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">Travel</button>
+                    <button class="filter-btn">Nature</button>
+                    <button class="filter-btn">Cityscapes</button>
+                </div>
+            </section>
+
+            <!-- Feed Section -->
+            <section class="feed-section">
+                <!-- Post 1 (Travel) -->
+                <article class="post-card">
+                    <div class="post-image-wrapper">
+                        <!-- Post 1 photo (Glamour) -->
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80"
+                            alt="Editorial Fashion" class="post-image">
+                        <i class="fa-solid fa-heart big-heart"></i>
+                        <div class="post-author-badge">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=150&q=80"
+                                alt="Aisha Navarro">
+                            <div class="author-info">
+                                <span class="author-name">Aisha N.</span>
+                                <span class="author-meta">2h · Fashion</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p class="post-caption"><strong>@aisha_n</strong> Stepping into the weekend like... ✨
+                            <strong>#runway</strong> <strong>#hautecouture</strong> <strong>#glamour</strong>
+                        </p>
+                        <div class="post-actions-row">
+                            <div class="action-icons">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-comment"></i>
+                                <i class="fa-solid fa-share"></i>
+                            </div>
+                            <div class="post-stats">128 likes · 24 comments</div>
+                        </div>
+                        <div class="post-tags">
+                            <span class="tag tag-blue">#sunset</span>
+                            <span class="tag tag-purple">#greece</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 2 (Luxury Lifestyle) -->
+                <article class="post-card">
+                    <div class="post-image-wrapper">
+                        <!-- Post 2 photo -->
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=600&q=80"
+                            alt="Runway" class="post-image">
+                        <i class="fa-solid fa-heart big-heart"></i>
+                        <div class="post-author-badge">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80"
+                                alt="Sienna Park">
+                            <div class="author-info">
+                                <span class="author-name">Sienna P.</span>
+                                <span class="author-meta">5h · Runway</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p class="post-caption"><strong>@sienna_park</strong> The runway is my happy place. 👑
+                            <strong>#catwalk</strong> <strong>#runway</strong> <strong>#fashion</strong>
+                        </p>
+                        <div class="post-actions-row">
+                            <div class="action-icons">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-comment"></i>
+                                <i class="fa-solid fa-share"></i>
+                            </div>
+                            <div class="post-stats">342 likes · 58 comments</div>
+                        </div>
+                        <div class="post-tags">
+                            <span class="tag tag-cyan">#forest</span>
+                            <span class="tag tag-purple">#morning</span>
+                            <span class="tag tag-pink">#hike</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 3 (Lifestyle) -->
+                <article class="post-card">
+                    <div class="post-image-wrapper">
+                        <!-- Post 3 photo (Lifestyle) -->
+                        <img src="https://images.unsplash.com/photo-1529543544282-ea669407fca3?auto=format&fit=crop&w=600&q=80"
+                            alt="Lifestyle" class="post-image">
+                        <i class="fa-solid fa-heart big-heart"></i>
+                        <div class="post-author-badge">
+                            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=150&q=80"
+                                alt="Mateo Alvarez">
+                            <div class="author-info">
+                                <span class="author-name">Mateo A.</span>
+                                <span class="author-meta">1d · Lifestyle</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p class="post-caption"><strong>@mateo_a</strong> Living life in full color. 💙✨
+                            <strong>#lifestyle</strong> <strong>#aesthetic</strong> <strong>#vibes</strong>
+                        </p>
+                        <div class="post-actions-row">
+                            <div class="action-icons">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-comment"></i>
+                                <i class="fa-solid fa-share"></i>
+                            </div>
+                            <div class="post-stats">2.1k likes · 310 comments</div>
+                        </div>
+                        <div class="post-tags">
+                            <span class="tag tag-pink">#citylights</span>
+                            <span class="tag tag-blue">#nightphotography</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 4 (Aesthetic Model) -->
+                <article class="post-card">
+                    <div class="post-image-wrapper">
+                        <!-- Post 4 photo -->
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+                            alt="Editorial Man" class="post-image">
+                        <i class="fa-solid fa-heart big-heart"></i>
+                        <div class="post-author-badge">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80"
+                                alt="Lucas Reed">
+                            <div class="author-info">
+                                <span class="author-name">Lucas R.</span>
+                                <span class="author-meta">3d · Portraits</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p class="post-caption"><strong>@lucas_r</strong> When the light hits just right. 📸✨
+                            <strong>#editorial</strong> <strong>#mensfashion</strong> <strong>#portrait</strong>
+                        </p>
+                        <div class="post-actions-row">
+                            <div class="action-icons">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-comment"></i>
+                                <i class="fa-solid fa-share"></i>
+                            </div>
+                            <div class="post-stats">784 likes · 102 comments</div>
+                        </div>
+                        <div class="post-tags">
+                            <span class="tag tag-purple">#architecture</span>
+                            <span class="tag tag-cyan">#design</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Extra Post 1 (Editorial) -->
+                <article class="post-card extra-post" style="display: none;">
+                    <div class="post-image-wrapper">
+                        <!-- Extra 1 photo -->
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80"
+                            alt="Beauty Shoot" class="post-image">
+                        <i class="fa-solid fa-heart big-heart"></i>
+                        <div class="post-author-badge">
+                            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=150&q=80"
+                                alt="Sarah J.">
+                            <div class="author-info">
+                                <span class="author-name">Sarah J.</span>
+                                <span class="author-meta">6h · Beauty</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p class="post-caption"><strong>@sarah_j</strong> Glow up is a lifestyle. ✨💄
+                            <strong>#glam</strong> <strong>#beauty</strong> <strong>#makeup</strong>
+                        </p>
+                        <div class="post-actions-row">
+                            <div class="action-icons">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-comment"></i>
+                                <i class="fa-solid fa-share"></i>
+                            </div>
+                            <div class="post-stats">512 likes · 43 comments</div>
+                        </div>
+                        <div class="post-tags">
+                            <span class="tag tag-blue">#portrait</span>
+                            <span class="tag tag-purple">#sunlight</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Extra Post 2 (Influencer) -->
+                <article class="post-card extra-post" style="display: none;">
+                    <div class="post-image-wrapper">
+                        <!-- Extra 2 photo (David L.) -->
+                        <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?auto=format&fit=crop&w=600&q=80"
+                            alt="Fitness Lifestyle" class="post-image">
+                        <i class="fa-solid fa-heart big-heart"></i>
+                        <div class="post-author-badge">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+                                alt="David L.">
+                            <div class="author-info">
+                                <span class="author-name">David L.</span>
+                                <span class="author-meta">8h · Fitness</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p class="post-caption"><strong>@david_l</strong> No days off. The grind never stops. 💪🔥
+                            <strong>#fitness</strong> <strong>#motivation</strong> <strong>#lifestyle</strong>
+                        </p>
+                        <div class="post-actions-row">
+                            <div class="action-icons">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-comment"></i>
+                                <i class="fa-solid fa-share"></i>
+                            </div>
+                            <div class="post-stats">890 likes · 112 comments</div>
+                        </div>
+                        <div class="post-tags">
+                            <span class="tag tag-cyan">#sports</span>
+                            <span class="tag tag-pink">#fitness</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Extra Post 3 (High Fashion) -->
+                <article class="post-card extra-post" style="display: none;">
+                    <div class="post-image-wrapper">
+                        <!-- Extra 3 photo (Emma T.) -->
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80"
+                            alt="High Fashion" class="post-image">
+                        <i class="fa-solid fa-heart big-heart"></i>
+                        <div class="post-author-badge">
+                            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=150&q=80"
+                                alt="Emma T.">
+                            <div class="author-info">
+                                <span class="author-name">Emma T.</span>
+                                <span class="author-meta">10h · Fashion</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p class="post-caption"><strong>@emma_t</strong> Style is not just clothing, it's attitude. 💃✨
+                            <strong>#hautecouture</strong> <strong>#fashion</strong> <strong>#vogue</strong>
+                        </p>
+                        <div class="post-actions-row">
+                            <div class="action-icons">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-comment"></i>
+                                <i class="fa-solid fa-share"></i>
+                            </div>
+                            <div class="post-stats">1.2k likes · 85 comments</div>
+                        </div>
+                        <div class="post-tags">
+                            <span class="tag tag-purple">#fashion</span>
+                            <span class="tag tag-blue">#style</span>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="load-more-posts" style="text-align: center; margin-top: 10px;">
+                    <button class="see-all-posts"
+                        style="background: none; border: none; color: var(--primary-blue); font-family: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer;">See
+                        all posts</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <div class="nav-icons">
+                <i class="fa-solid fa-house active"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-plus"></i>
+                <span class="nav-icon-wrapper">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="notification-badge">2</span>
+                </span>
+                <a href="profile.html"><i class="fa-solid fa-user"></i></a>
+            </div>
+            <!-- Floating Action Button -->
+            <button class="fab">
+                <i class="fa-solid fa-wand-magic-sparkles ai-icon"></i>
+            </button>
+        </nav>
+    </div>
+
+    <!-- Script to toggle Extra Stories -->
+    <script>
+        document.querySelector('.see-all').addEventListener('click', function (e) {
+            e.preventDefault();
+            const extraStories = document.querySelectorAll('.extra-story');
+            let isHidden = true;
+
+            extraStories.forEach(story => {
+                if (story.style.display !== 'none') {
+                    isHidden = false;
+                }
+            });
+
+            extraStories.forEach(story => {
+                story.style.display = isHidden ? 'flex' : 'none';
+            });
+
+            // Change text of 'See all' depending on state
+            this.textContent = isHidden ? 'See less' : 'See all';
+        });
+
+        // Script to toggle Extra Posts
+        document.querySelector('.see-all-posts').addEventListener('click', function (e) {
+            e.preventDefault();
+            const extraPosts = document.querySelectorAll('.extra-post');
+            let isHidden = true;
+
+            extraPosts.forEach(post => {
+                if (post.style.display !== 'none') {
+                    isHidden = false;
+                }
+            });
+
+            extraPosts.forEach(post => {
+                post.style.display = isHidden ? 'block' : 'none';
+            });
+
+            // Change text of 'See all' depending on state
+            this.textContent = isHidden ? 'See less posts' : 'See all posts';
+        });
+
+        // Double Click to Like Animation
+        const postImages = document.querySelectorAll('.post-image');
+
+        postImages.forEach(image => {
+            image.addEventListener('dblclick', function (e) {
+                const wrapper = e.target.closest('.post-image-wrapper');
+                if (!wrapper) return;
+
+                const heartIcon = wrapper.querySelector('.big-heart');
+                const actionHeartIcon = wrapper.nextElementSibling.querySelector('.action-icons i:first-child');
+
+                // Toggle Logic
+                const isLiked = actionHeartIcon.classList.contains('fa-solid');
+
+                if (isLiked) {
+                    // Remove like
+                    actionHeartIcon.classList.remove('fa-solid', 'fa-beat');
+                    actionHeartIcon.classList.add('fa-regular');
+                    actionHeartIcon.style.color = '';
+                    actionHeartIcon.style.animationDuration = '';
+                } else {
+                    // Add like and play big animation
+                    heartIcon.classList.add('like-animation');
+                    actionHeartIcon.classList.remove('fa-regular');
+                    actionHeartIcon.classList.add('fa-solid', 'fa-beat');
+                    actionHeartIcon.style.color = '#ff0000';
+                    actionHeartIcon.style.setProperty('--fa-animation-duration', '2s');
+
+                    setTimeout(() => {
+                        heartIcon.classList.remove('like-animation');
+                    }, 800);
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

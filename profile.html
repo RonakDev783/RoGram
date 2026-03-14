@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoGram - Profile</title>
+    <!-- Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fa-solid fa-lock" style="font-size: 0.9rem; color: var(--text-primary);"></i>
+                <span style="font-size: 1.2rem;">ronak_sharma</span>
+                <i class="fa-solid fa-chevron-down"
+                    style="font-size: 0.8rem; margin-left: -2px; color: var(--text-primary);"></i>
+            </div>
+            <div class="action-icons" style="gap: 20px;">
+                <i class="fa-regular fa-square-plus" style="font-size: 1.4rem; color: var(--text-primary);"></i>
+                <i class="fa-solid fa-bars" style="font-size: 1.4rem; color: var(--text-primary);"></i>
+            </div>
+        </header>
+
+        <main class="profile-main">
+            <!-- Background Banner -->
+            <div class="profile-banner"></div>
+
+            <!-- Profile Info Section -->
+            <section class="profile-card">
+                <div class="profile-avatar-container">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80"
+                        alt="Ronak">
+                </div>
+
+                <div class="profile-bio">
+                    <h2 class="profile-name">Ronak Sharma</h2>
+                    <span class="profile-category" style="margin-bottom: 12px; font-weight: 500;">New Delhi, IN</span>
+                    <p class="bio-text" style="color: #4a5568;">Turning coffee into code & capturing moments.<br>Travel
+                        • Tech • Life<br><span style="font-weight: 600;">Always available for chat</span></p>
+                </div>
+
+                <div class="profile-actions">
+                    <button class="btn-icon profile-btn round-icon-btn"><i class="fa-regular fa-comment-dots"
+                            style="color: #4361ee;"></i></button>
+                    <button class="btn-primary profile-btn follow-btn">Follow</button>
+                    <button class="btn-icon profile-btn round-icon-btn"><i class="fa-solid fa-share-nodes"
+                            style="color: #4361ee;"></i></button>
+                </div>
+
+                <div class="profile-stats-container">
+                    <div class="stat-box">
+                        <span class="stat-number">870</span>
+                        <span class="stat-label">Following</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <span class="stat-number">120k</span>
+                        <span class="stat-label">Followers</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <span class="stat-number">354k</span>
+                        <span class="stat-label">Likes</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Suggested Profiles (Followers equivalent in reference) -->
+            <section class="suggested-section">
+                <div class="section-header" style="padding: 0 20px 12px; margin-bottom: 0;">
+                    <h3 style="font-size: 0.95rem; font-weight: 700; color: #333;">Suggested Profiles</h3>
+                    <a href="#" class="see-all" style="color: #4361ee;">View All</a>
+                </div>
+                <div class="stories-list suggested-list">
+                    <div class="story-item">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=150&q=80"
+                            alt="Aisha" class="suggested-avatar">
+                        <span class="story-name">Aisha</span>
+                    </div>
+                    <div class="story-item">
+                        <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=150&q=80"
+                            alt="Mateo" class="suggested-avatar">
+                        <span class="story-name">Mateo</span>
+                    </div>
+                    <div class="story-item">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80"
+                            alt="Sienna" class="suggested-avatar">
+                        <span class="story-name">Sienna</span>
+                    </div>
+                    <div class="story-item">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=150&q=80"
+                            alt="Lucas" class="suggested-avatar">
+                        <span class="story-name">Lucas</span>
+                    </div>
+                    <div class="story-item">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=150&q=80"
+                            alt="Sarah" class="suggested-avatar">
+                        <span class="story-name">Sarah</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Posts Label -->
+            <div style="padding: 10px 20px;">
+                <h3 style="font-size: 0.95rem; font-weight: 700; color: #333;">Posts</h3>
+            </div>
+
+            <!-- Photo Grid -->
+            <section class="profile-grid">
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                    <i class="fa-solid fa-clone multiple-icon"></i>
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1529543544282-ea669407fca3?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                    <i class="fa-solid fa-play video-icon"></i>
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80"
+                        alt="Post">
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <div class="nav-icons">
+                <a href="index.html" style="color: inherit; text-decoration: none;"><i
+                        class="fa-solid fa-house"></i></a>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-plus"></i>
+                <span class="nav-icon-wrapper">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="notification-badge">2</span>
+                </span>
+                <i class="fa-solid fa-user active"></i>
+            </div>
+            <!-- Floating Action Button -->
+            <button class="fab">
+                <i class="fa-solid fa-wand-magic-sparkles ai-icon"></i>
+            </button>
+        </nav>
+    </div>
+</body>
+
+</html>
